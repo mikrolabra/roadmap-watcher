@@ -1,6 +1,6 @@
 # Roadmap Watcher
 
-Keeping up with the [Microsoft 365 roadmap](https://www.microsoft.com/microsoft-365/roadmap) and [Azure Updates](https://azure.microsoft.com/updates) is a chore for IT admins and product owners. Roadmap Watcher is a Teams agent, built in Copilot Studio, that does it for them. Each user picks the products or product packs they care about, and the agent sends a ranked digest card on the schedule they choose. Each item reaches a user only once.
+Keeping up with the [Microsoft Copilot Roadmap](https://www.microsoft.com/microsoft-365/roadmap) (formerly the Microsoft AI at Work Roadmap) and [Azure Updates](https://azure.microsoft.com/updates) is a chore for IT admins and product owners. Roadmap Watcher is a Teams agent, built in Copilot Studio, that does it for them. Each user picks the products or product packs they care about, and the agent sends a ranked digest card on the schedule they choose. Each item reaches a user only once.
 
 Every digest is grouped into three sections:
 
@@ -54,7 +54,7 @@ All 19 are Copilot Studio workflows. Users need no Dataverse access: every workf
 
 | Workflow | Trigger | What it does |
 | --- | --- | --- |
-| **AIT Roadmap Watch - Harvest** | Daily, 06:00 UTC | Pages through Microsoft 365 roadmap items modified since the last watermark and upserts them into Dataverse. Keyword rules set the Security, Action required and Retirement flags. Hits on Action required and Retirement go through an AI prompt (`ait_VerifyRetirement`) that confirms or clears them. The watermark only moves forward after a successful run. |
+| **AIT Roadmap Watch - Harvest** | Daily, 06:00 UTC | Pages through Microsoft Copilot Roadmap items modified since the last watermark and upserts them into Dataverse. Keyword rules set the Security, Action required and Retirement flags. Hits on Action required and Retirement go through an AI prompt (`ait_VerifyRetirement`) that confirms or clears them. The watermark only moves forward after a successful run. |
 | **AIT Roadmap Watch - Harvest Azure** | Daily, 06:00 UTC | Does the same for Azure Updates. Turned off by `ait_HarvestAzure = no`. |
 | **AIT Roadmap Watch - Catalog Refresh** | Weekly, Monday 05:00 UTC | Reads product facets from the roadmap and adds new product names to the catalog. |
 | **AIT Roadmap Watch - Digest** | Daily, 07:00 UTC | Finds every active subscriber whose digest is due and calls Send Digest for each. |
