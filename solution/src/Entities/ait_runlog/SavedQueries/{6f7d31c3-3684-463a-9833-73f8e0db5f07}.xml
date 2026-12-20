@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{6f7d31c3-3684-463a-9833-73f8e0db5f07}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ait_name" select="1" icon="1" preview="1">
+        <row name="result" id="ait_runlogid">
+          <cell name="ait_startedon" width="140" />
+          <cell name="ait_runtype" width="130" />
+          <cell name="ait_source" width="110" />
+          <cell name="ait_runstatus" width="100" />
+          <cell name="ait_itemcount" width="80" />
+          <cell name="ait_endedon" width="140" />
+          <cell name="ait_name" width="260" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ait_runlog">
+          <attribute name="ait_runlogid" />
+          <attribute name="ait_startedon" />
+          <attribute name="ait_runtype" />
+          <attribute name="ait_source" />
+          <attribute name="ait_runstatus" />
+          <attribute name="ait_itemcount" />
+          <attribute name="ait_endedon" />
+          <attribute name="ait_name" />
+          <order attribute="ait_startedon" descending="true" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Active Run logs" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

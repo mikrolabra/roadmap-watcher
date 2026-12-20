@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Workflow WorkflowId="{d19024ca-dee8-f111-84ea-000d3ad895be}" Name="AIT Roadmap Watch - Products" Description="Workflow for /products [text]: lists active catalog products whose name, display name or aliases contain the text. /products azure lists the Azure products; Azure products are marked in every list." xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <JsonFileName>/Workflows/AITRoadmapWatch-Products-D19024CA-DEE8-F111-84EA-000D3AD895BE.json</JsonFileName>
+  <Type>1</Type>
+  <Subprocess>0</Subprocess>
+  <Category>5</Category>
+  <Mode>0</Mode>
+  <Scope>4</Scope>
+  <OnDemand>0</OnDemand>
+  <TriggerOnCreate>0</TriggerOnCreate>
+  <TriggerOnDelete>0</TriggerOnDelete>
+  <AsyncAutodelete>0</AsyncAutodelete>
+  <SyncWorkflowLogOnFailure>0</SyncWorkflowLogOnFailure>
+  <StateCode>1</StateCode>
+  <StatusCode>2</StatusCode>
+  <RunAs>1</RunAs>
+  <IsTransacted>1</IsTransacted>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <BusinessProcessType>0</BusinessProcessType>
+  <IsCustomProcessingStepAllowedForOtherPublishers>1</IsCustomProcessingStepAllowedForOtherPublishers>
+  <ModernFlowType>1</ModernFlowType>
+  <PrimaryEntity>none</PrimaryEntity>
+  <LocalizedNames>
+    <LocalizedName languagecode="1033" description="AIT Roadmap Watch - Products" />
+  </LocalizedNames>
+  <Descriptions>
+    <Description languagecode="1033" description="Workflow for /products [text]: lists active catalog products whose name, display name or aliases contain the text. /products azure lists the Azure products; Azure products are marked in every list." />
+  </Descriptions>
+</Workflow>

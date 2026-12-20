@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ImportExportXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" OrganizationVersion="9.2.26114.157" OrganizationSchemaType="Standard" CRMServerServiceabilityVersion="9.2.26122.00131">
+  <Entities />
+  <Roles />
+  <Workflows />
+  <FieldSecurityProfiles />
+  <Templates />
+  <EntityMaps />
+  <EntityRelationships />
+  <OrganizationSettings />
+  <optionsets />
+  <CustomControls />
+  <AppModuleSiteMaps />
+  <AppModules />
+  <EntityDataProviders />
+  <AIModels>
+    <AIModel>
+      <msdyn_aimodelid>{e12683b2-2e51-42dd-ad08-1d6394ab2533}</msdyn_aimodelid>
+      <msdyn_name>ait_VerifyRetirement</msdyn_name>
+      <msdyn_templateid>{edfdb190-3791-45d8-9a6c-8f90a37c278a}</msdyn_templateid>
+      <statecode>1</statecode>
+      <statuscode>1</statuscode>
+      <IsCustomizable>1</IsCustomizable>
+      <msdyn_activerunconfigurationid>{d8a1a9ea-44ed-4425-ab58-2e23b0a61b7b}</msdyn_activerunconfigurationid>
+      <AIConfigurations>
+        <AIConfiguration>
+          <msdyn_aiconfigurationid>{d8a1a9ea-44ed-4425-ab58-2e23b0a61b7b}</msdyn_aiconfigurationid>
+          <msdyn_customconfiguration>{"version":"GptDynamicPrompt-2","prompt":[{"type":"literal","text":"\r\nYou review one item from the Microsoft 365 public roadmap. A keyword filter flagged it for one or more of three categories. Decide for each category whether the item really belongs to it. Judge only from the item text below. Do not use outside knowledge.\r\n\r\nCategories:\r\n\r\nisSecurity: true only if the item mitigates an active threat (phishing, malware, ransomware, exploitation, account compromise, a vulnerability) or changes a security default that users or admins will notice. False if the item simply adds or improves a security, compliance or identity feature that customers can choose to use.\r\n\r\nisActionRequired: true only if an administrator or user must do something by a date, or something will break or stop working without action. False for optional settings, opt-in features, or general recommendations.\r\n\r\nisRetirement: true only if a Microsoft product, feature, app, API or setting is being retired, deprecated, removed, discontinued or replaced for customers. False if the words describe something else, for example developers retiring their own tools, a retirement or holiday calendar, or replacing content inside a document.\r\n\r\nretirementMonth: when isRetirement is true and the text states when the retirement takes effect, give that month as YYYY-MM. Otherwise null. Do not guess a month from the GA or preview date.\r\n\r\nreason: one sentence, at most 200 characters, that a busy administrator can read in a digest. Say what happens and why it matters. If every category is false, say briefly why the keywords were a false alarm.\r\n\r\nItem:\r\nTitle: "},{"type":"inputVariable","id":"Title"},{"type":"literal","text":" \r\nProducts: "},{"type":"inputVariable","id":"Products"},{"type":"literal","text":" \r\n"},{"type":"inputVariable","id":"Dates"},{"type":"literal","text":" \r\nKeyword hits: "},{"type":"inputVariable","id":"KeywordHits"},{"type":"literal","text":" \r\nDescription:\r  "},{"type":"inputVariable","id":"Description"},{"type":"literal","text":" \r\n\r\nReturn only the JSON object."}],"definitions":{"inputs":[{"id":"Title","text":"Title","type":"text","quickTestValue":"Microsoft Teams: QR code protection in Teams messaging"},{"id":"Description","text":"Description","type":"text","quickTestValue":"Microsoft Teams will provide additional protection for QR codes ..."},{"id":"Products","text":"Products","type":"text","quickTestValue":"Microsoft Teams"},{"id":"Dates","text":"Dates","type":"text"},{"id":"KeywordHits","text":"KeywordHits","type":"text","quickTestValue":"Security 'phishing'"}],"formulas":[],"data":[],"output":{"formats":["json"],"jsonSchema":{"type":"object","properties":{"isSecurity":{"type":"boolean"},"isActionRequired":{"type":"boolean"},"isRetirement":{"type":"boolean"},"retirementMonth":{"type":"string"},"reason":{"type":"string"}}},"jsonExamples":[{"isSecurity":false,"isActionRequired":false,"isRetirement":true,"retirementMonth":"2026-12","reason":"Classic Teams meeting add-in for Outlook retires in December 2026; users must move to the new add-in."}],"isCustomUserFormat":true}},"modelParameters":{"modelType":"gpt-41-mini","gptParameters":{"temperature":0}},"settings":{"recordRetrievalLimit":30,"shouldPreserveRecordLinks":null,"runtime":null},"code":"","signature":""}</msdyn_customconfiguration>
+          <msdyn_majoriterationnumber>5</msdyn_majoriterationnumber>
+          <msdyn_minoriterationnumber>0</msdyn_minoriterationnumber>
+          <msdyn_name>e12683b2-2e51-42dd-ad08-1d6394ab2533_10/13/2026 9:20:05 PM</msdyn_name>
+          <msdyn_modelrundataspecification>H4sIAAAAAAAACpWSwU7DMBBEfwXtORckxCG3QKlACIqSiLvrbKlRagd7rRJV/XecOIRQuyj45p3x83jXByga5Euld4xeURuhJKSXCTzIxlKuFN1JEtRCeoCFME3N2me2Q0gBEsiItFhbQtPJpaAaQ58vJ7BqyLFZDemG1QYTKNum0wvHkG9wTGCBhmvR20LMVJwDe9GqspxMSBqVWZnY8LqTNH15DuAR273S1b2IRZmKc2CsqoT33CpJ+EkhMgssUzBp+8O9YQavr77pR8dfWfrv1OMpSn9x8ICNkMJsc2QmNuNlr14McuS4cfk5WY2VT9p/O29ard+Rd3fOTi5MgdzqqHmijTHKvfKNLJC6MMJkvNvm+GGFixSjnDj+YOVIzrJDGenmL/UsQ4+eJzf5bYg5NUQarM9MZqgHJ/z6AiasrJdEBAAA</msdyn_modelrundataspecification>
+          <msdyn_type>190690001</msdyn_type>
+          <msdyn_aimodelid>{e12683b2-2e51-42dd-ad08-1d6394ab2533}</msdyn_aimodelid>
+          <msdyn_trainedmodelaiconfigurationpareid>{fecb90a7-83c6-f111-a05a-000d3ad895be}</msdyn_trainedmodelaiconfigurationpareid>
+          <statecode>2</statecode>
+          <statuscode>7</statuscode>
+          <IsCustomizable>1</IsCustomizable>
+          <msdyn_templateversion>1</msdyn_templateversion>
+        </AIConfiguration>
+        <AIConfiguration>
+          <msdyn_aiconfigurationid>{fecb90a7-83c6-f111-a05a-000d3ad895be}</msdyn_aiconfigurationid>
+          <msdyn_majoriterationnumber>1</msdyn_majoriterationnumber>
+          <msdyn_minoriterationnumber>0</msdyn_minoriterationnumber>
+          <msdyn_modeldata>bb4ad005-84fb-453c-8a15-b224fc8a75c9</msdyn_modeldata>
+          <msdyn_name>e12683b2-2e51-42dd-ad08-1d6394ab2533_Training_10/12/2026 9:26:59 PM</msdyn_name>
+          <msdyn_modelrundataspecification>
+        {
+          "schemaVersion": 2,
+          "input": {},
+          "output": {}
+        }
+      </msdyn_modelrundataspecification>
+          <msdyn_type>190690000</msdyn_type>
+          <msdyn_aimodelid>{e12683b2-2e51-42dd-ad08-1d6394ab2533}</msdyn_aimodelid>
+          <statecode>2</statecode>
+          <statuscode>6</statuscode>
+          <IsCustomizable>1</IsCustomizable>
+          <msdyn_templateversion>1</msdyn_templateversion>
+        </AIConfiguration>
+      </AIConfigurations>
+    </AIModel>
+  </AIModels>
+  <connectionreferences>
+    <connectionreference connectionreferencelogicalname="ait_Dataverse">
+      <connectionreferencedisplayname>AIT Roadmap Watch Dataverse</connectionreferencedisplayname>
+      <connectorid>/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps</connectorid>
+      <iscustomizable>1</iscustomizable>
+      <promptingbehavior>0</promptingbehavior>
+      <statecode>0</statecode>
+      <statuscode>1</statuscode>
+    </connectionreference>
+    <connectionreference connectionreferencelogicalname="ait_Teams">
+      <connectionreferencedisplayname>AIT Roadmap Watch Teams</connectionreferencedisplayname>
+      <connectorid>/providers/Microsoft.PowerApps/apis/shared_teams</connectorid>
+      <iscustomizable>1</iscustomizable>
+      <promptingbehavior>0</promptingbehavior>
+      <statecode>0</statecode>
+      <statuscode>1</statuscode>
+    </connectionreference>
+  </connectionreferences>
+  <Languages>
+    <Language>1033</Language>
+  </Languages>
+</ImportExportXml>

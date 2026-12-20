@@ -1,0 +1,200 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{5de514ca-e399-453b-9f9d-a70cbf9a3d06}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab name="general" id="{FAF93EEB-B1EC-C7E9-A9F7-04DEA567D87E}" IsUserDefined="1" verticallayout="true" expanded="true" showlabel="true">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="50%">
+              <sections>
+                <section name="pack" id="{F8F1EBC1-BAFC-A611-7DF2-7867D46181EB}" IsUserDefined="1" showlabel="true" showbar="false" columns="1">
+                  <labels>
+                    <label description="Pack" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{6B1D01EC-AD56-5B59-9AAA-2B25F6E0840E}" showlabel="true">
+                        <labels>
+                          <label description="Name" languagecode="1033" />
+                        </labels>
+                        <control id="ait_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ait_name" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{8F8D8D7A-018C-0DAC-AC17-2384FD60382D}" showlabel="true">
+                        <labels>
+                          <label description="Code" languagecode="1033" />
+                        </labels>
+                        <control id="ait_code" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ait_code" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{18C26854-3911-440D-EC50-306E650C46C7}" showlabel="true">
+                        <labels>
+                          <label description="Is active" languagecode="1033" />
+                        </labels>
+                        <control id="ait_isactive" classid="{67FAC785-CD58-4f9f-ABB3-4B7DDC6ED5ED}" datafieldname="ait_isactive" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{76AF51A4-F972-3635-349E-72344DD84233}" showlabel="true">
+                        <labels>
+                          <label description="Source" languagecode="1033" />
+                        </labels>
+                        <control id="ait_source" classid="{3EF39988-22BB-4f0b-BBBE-64B5A3748AEE}" datafieldname="ait_source" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{33E033E6-64C4-DC9D-7377-015175DA71F0}" showlabel="true">
+                        <labels>
+                          <label description="Azure category" languagecode="1033" />
+                        </labels>
+                        <control id="ait_azurecategory" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ait_azurecategory" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+            <column width="50%">
+              <sections>
+                <section name="about" id="{3FE01620-7314-5112-577E-0FE8417702BB}" IsUserDefined="1" showlabel="true" showbar="false" columns="1">
+                  <labels>
+                    <label description="Description" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{353C6265-714B-525C-7FAC-BBC8DA845CCB}" showlabel="true">
+                        <labels>
+                          <label description="Description" languagecode="1033" />
+                        </labels>
+                        <control id="ait_description" classid="{E0DECE4B-6FC8-4a8f-A065-082708572369}" datafieldname="ait_description" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab name="products" id="{837EF11F-A511-8201-E956-1B61C2D74A55}" IsUserDefined="1" verticallayout="true" expanded="true" showlabel="true">
+          <labels>
+            <label description="Products" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section name="products" id="{D0431B70-F279-8908-9892-7CB70F319E3F}" IsUserDefined="1" showlabel="true" showbar="false" columns="1">
+                  <labels>
+                    <label description="Products in this pack" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{70D8DC92-E769-DB48-9963-D8CA097FD4E9}" showlabel="false" rowspan="10">
+                        <labels>
+                          <label description="Products" languagecode="1033" />
+                        </labels>
+                        <control id="pack_products" classid="{E7A81278-8635-4d9e-8D4D-59480B391C5B}" indicationOfSubgrid="true">
+                          <parameters>
+                            <RecordsPerPage>25</RecordsPerPage>
+                            <AutoExpand>Fixed</AutoExpand>
+                            <EnableQuickFind>false</EnableQuickFind>
+                            <EnableViewPicker>false</EnableViewPicker>
+                            <ViewIds>{ED9B7C33-F88E-4E79-B7B1-81C879792A33}</ViewIds>
+                            <EnableJumpBar>false</EnableJumpBar>
+                            <ChartGridMode>Grid</ChartGridMode>
+                            <VisualizationId />
+                            <IsUserView>false</IsUserView>
+                            <IsUserChart>false</IsUserChart>
+                            <TargetEntityType>ait_product</TargetEntityType>
+                            <RelationshipName>ait_pack_product</RelationshipName>
+                            <ViewId>{ED9B7C33-F88E-4E79-B7B1-81C879792A33}</ViewId>
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab name="subscriptions" id="{CE478A60-1D51-25ED-8560-BF9939C91B83}" IsUserDefined="1" verticallayout="true" expanded="true" showlabel="true">
+          <labels>
+            <label description="Subscriptions" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section name="subscriptions" id="{94029485-94A9-5881-A90D-67CC7B1B3256}" IsUserDefined="1" showlabel="true" showbar="false" columns="1">
+                  <labels>
+                    <label description="Users who follow this pack" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{B166419E-67E6-CB79-45D8-F69E4EC76EF9}" showlabel="false" rowspan="10">
+                        <labels>
+                          <label description="Subscriptions" languagecode="1033" />
+                        </labels>
+                        <control id="pack_subscriptions" classid="{E7A81278-8635-4d9e-8D4D-59480B391C5B}" indicationOfSubgrid="true">
+                          <parameters>
+                            <RecordsPerPage>25</RecordsPerPage>
+                            <AutoExpand>Fixed</AutoExpand>
+                            <EnableQuickFind>false</EnableQuickFind>
+                            <EnableViewPicker>false</EnableViewPicker>
+                            <ViewIds>{2388716F-5ACF-4C6E-9A17-E7EAF403E297}</ViewIds>
+                            <EnableJumpBar>false</EnableJumpBar>
+                            <ChartGridMode>Grid</ChartGridMode>
+                            <VisualizationId />
+                            <IsUserView>false</IsUserView>
+                            <IsUserChart>false</IsUserChart>
+                            <TargetEntityType>ait_subscription</TargetEntityType>
+                            <RelationshipName>ait_pack_subscription</RelationshipName>
+                            <ViewId>{2388716F-5ACF-4C6E-9A17-E7EAF403E297}</ViewId>
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

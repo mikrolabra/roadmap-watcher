@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<optionset Name="ait_frequency" localizedName="Digest frequency" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <OptionSetType>picklist</OptionSetType>
+  <IsGlobal>1</IsGlobal>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <displaynames>
+    <displayname description="Digest frequency" languagecode="1033" />
+  </displaynames>
+  <options>
+    <option value="748120000" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Daily" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="748120001" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Weekly" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="748120002" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Monthly" languagecode="1033" />
+      </labels>
+    </option>
+  </options>
+</optionset>

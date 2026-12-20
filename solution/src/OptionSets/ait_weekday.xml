@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<optionset Name="ait_weekday" localizedName="Weekday" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <OptionSetType>picklist</OptionSetType>
+  <IsGlobal>1</IsGlobal>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <displaynames>
+    <displayname description="Weekday" languagecode="1033" />
+  </displaynames>
+  <options>
+    <option value="748120000" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Monday" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="748120001" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Tuesday" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="748120002" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Wednesday" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="748120003" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Thursday" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="748120004" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Friday" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="748120005" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Saturday" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="748120006" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Sunday" languagecode="1033" />
+      </labels>
+    </option>
+  </options>
+</optionset>

@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{70c82c07-55ba-4091-91a2-4041e85bba67}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab name="general" id="{AD99A275-F213-7019-2DF6-9B92A29B1D64}" IsUserDefined="1" verticallayout="true" expanded="true" showlabel="true">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section name="subscription" id="{25395372-DB8D-D663-6B36-2F63C4BE5021}" IsUserDefined="1" showlabel="true" showbar="false" columns="1">
+                  <labels>
+                    <label description="Subscription (managed by the agent)" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{4F208EF5-E3AC-C32D-052B-7C7A381E62A4}" showlabel="true">
+                        <labels>
+                          <label description="Name" languagecode="1033" />
+                        </labels>
+                        <control id="ait_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ait_name" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{A8A043F1-F5BF-D81F-16F6-9022E5DCBDF3}" showlabel="true">
+                        <labels>
+                          <label description="Subscriber" languagecode="1033" />
+                        </labels>
+                        <control id="ait_subscriberid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ait_subscriberid" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{45F715CE-EB18-5326-2E8A-DB8720BA8C6A}" showlabel="true">
+                        <labels>
+                          <label description="Target key" languagecode="1033" />
+                        </labels>
+                        <control id="ait_targetkey" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ait_targetkey" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{91896746-24E2-BA6C-E3C5-BBA54196E49C}" showlabel="true">
+                        <labels>
+                          <label description="Product" languagecode="1033" />
+                        </labels>
+                        <control id="ait_productid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ait_productid" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{046A063A-BB64-16A4-116D-34E501C36AD4}" showlabel="true">
+                        <labels>
+                          <label description="Pack" languagecode="1033" />
+                        </labels>
+                        <control id="ait_packid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ait_packid" disabled="true" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{125b2620-60ed-4381-b31c-d395d805f020}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ait_displayname" select="1" icon="1" preview="1">
+        <row name="result" id="ait_subscriberid">
+          <cell name="ait_displayname" width="200" />
+          <cell name="ait_upn" width="240" />
+          <cell name="ait_frequency" width="100" />
+          <cell name="ait_weekday" width="100" />
+          <cell name="ait_ispaused" width="80" />
+          <cell name="ait_lastdigeston" width="140" />
+          <cell name="ait_nextdueon" width="140" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ait_subscriber">
+          <attribute name="ait_subscriberid" />
+          <attribute name="ait_displayname" />
+          <attribute name="ait_upn" />
+          <attribute name="ait_frequency" />
+          <attribute name="ait_weekday" />
+          <attribute name="ait_ispaused" />
+          <attribute name="ait_lastdigeston" />
+          <attribute name="ait_nextdueon" />
+          <order attribute="ait_displayname" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Active Subscribers" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

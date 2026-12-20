@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{070d7f42-c07b-4e5b-9fae-47471ee89d5b}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab name="general" id="{74C6A216-DBD2-36A7-5940-2BBA891AC6AD}" IsUserDefined="1" verticallayout="true" expanded="true" showlabel="true">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section name="rule" id="{228F9BB9-3B7D-B15E-8757-9099EE1854B7}" IsUserDefined="1" showlabel="true" showbar="false" columns="1">
+                  <labels>
+                    <label description="Rule" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{50AB6F38-53D2-7B71-FF0A-D29342A36AF3}" showlabel="true">
+                        <labels>
+                          <label description="Phrase" languagecode="1033" />
+                        </labels>
+                        <control id="ait_phrase" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ait_phrase" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{91737483-BF57-ABEB-E193-F86C4393227C}" showlabel="true">
+                        <labels>
+                          <label description="Flag" languagecode="1033" />
+                        </labels>
+                        <control id="ait_flag" classid="{3EF39988-22BB-4f0b-BBBE-64B5A3748AEE}" datafieldname="ait_flag" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{419C3478-A77B-CC94-7237-67B9B76B69D7}" showlabel="true">
+                        <labels>
+                          <label description="Field" languagecode="1033" />
+                        </labels>
+                        <control id="ait_field" classid="{3EF39988-22BB-4f0b-BBBE-64B5A3748AEE}" datafieldname="ait_field" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{A2EAEC07-0266-FB80-3B11-BE46E94CB6AB}" showlabel="true">
+                        <labels>
+                          <label description="Is active" languagecode="1033" />
+                        </labels>
+                        <control id="ait_isactive" classid="{67FAC785-CD58-4f9f-ABB3-4B7DDC6ED5ED}" datafieldname="ait_isactive" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

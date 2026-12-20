@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{f2d3dc81-dc03-43a4-b421-e3b1d366a30e}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ait_name" select="1" icon="1" preview="1">
+        <row name="result" id="ait_notificationid">
+          <cell name="ait_senton" width="140" />
+          <cell name="ait_subscriberid" width="200" />
+          <cell name="ait_roadmapitemid" width="360" />
+          <cell name="ait_category" width="120" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>2</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ait_notification">
+          <attribute name="ait_notificationid" />
+          <attribute name="ait_senton" />
+          <attribute name="ait_subscriberid" />
+          <attribute name="ait_roadmapitemid" />
+          <attribute name="ait_category" />
+          <order attribute="ait_senton" descending="true" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Notification Associated View" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

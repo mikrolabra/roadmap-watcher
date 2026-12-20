@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>1</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{bc1cbc44-ea53-4931-8339-749dd402c148}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ait_title" select="1" icon="1" preview="1">
+        <row name="result" id="ait_roadmapitemid">
+          <cell name="ait_roadmapid" width="90" />
+          <cell name="ait_title" width="360" />
+          <cell name="ait_products" width="220" />
+          <cell name="ait_status" width="110" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>4</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ait_roadmapitem">
+          <attribute name="ait_roadmapitemid" />
+          <attribute name="ait_title" />
+          <attribute name="createdon" />
+          <order attribute="ait_title" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <filter type="or" isquickfindfields="1">
+            <condition attribute="ait_title" operator="like" value="{0}" />
+            <condition attribute="ait_roadmapid" operator="like" value="{0}" />
+            <condition attribute="ait_products" operator="like" value="{0}" />
+          </filter>
+          <attribute name="ait_roadmapid" />
+          <attribute name="ait_products" />
+          <attribute name="ait_status" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Quick Find Active Roadmap items" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

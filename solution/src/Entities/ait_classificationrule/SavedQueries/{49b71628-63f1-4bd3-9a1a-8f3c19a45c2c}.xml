@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{49b71628-63f1-4bd3-9a1a-8f3c19a45c2c}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ait_phrase" select="1" icon="1" preview="1">
+        <row name="result" id="ait_classificationruleid">
+          <cell name="ait_phrase" width="260" />
+          <cell name="ait_flag" width="140" />
+          <cell name="ait_field" width="120" />
+          <cell name="ait_isactive" width="90" />
+          <cell name="modifiedon" width="140" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ait_classificationrule">
+          <attribute name="ait_classificationruleid" />
+          <attribute name="ait_phrase" />
+          <attribute name="ait_flag" />
+          <attribute name="ait_field" />
+          <attribute name="ait_isactive" />
+          <attribute name="modifiedon" />
+          <order attribute="ait_flag" descending="false" />
+          <order attribute="ait_phrase" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Active Classification rules" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

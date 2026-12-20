@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{e611a501-7a3d-4acb-9cea-60cbb43d9770}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab name="general" id="{22C8CC40-0FFA-A7CB-88AB-08E764C2DF75}" IsUserDefined="1" verticallayout="true" expanded="true" showlabel="true">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section name="notification" id="{98098B31-ED7D-24FA-33F6-006C7E0AA54D}" IsUserDefined="1" showlabel="true" showbar="false" columns="1">
+                  <labels>
+                    <label description="Sent item (written by the Digest)" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{C7BB80D4-4B88-7B3F-9961-59E3576AB4EC}" showlabel="true">
+                        <labels>
+                          <label description="Name" languagecode="1033" />
+                        </labels>
+                        <control id="ait_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ait_name" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{5FB0E985-52C3-459B-0513-3B4F5E96C901}" showlabel="true">
+                        <labels>
+                          <label description="Subscriber" languagecode="1033" />
+                        </labels>
+                        <control id="ait_subscriberid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ait_subscriberid" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{3684DB99-41C1-D7E9-4509-A8B48C7C987C}" showlabel="true">
+                        <labels>
+                          <label description="Roadmap item" languagecode="1033" />
+                        </labels>
+                        <control id="ait_roadmapitemid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ait_roadmapitemid" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{AC20D67F-0615-468A-0A95-EBAB47AA77CF}" showlabel="true">
+                        <labels>
+                          <label description="Category" languagecode="1033" />
+                        </labels>
+                        <control id="ait_category" classid="{3EF39988-22BB-4f0b-BBBE-64B5A3748AEE}" datafieldname="ait_category" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{7B453C68-C095-4598-8A71-F5755F73961F}" showlabel="true">
+                        <labels>
+                          <label description="Sent on" languagecode="1033" />
+                        </labels>
+                        <control id="ait_senton" classid="{5B773807-9FB2-42db-97C3-7A91EFF8ADFF}" datafieldname="ait_senton" disabled="true" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

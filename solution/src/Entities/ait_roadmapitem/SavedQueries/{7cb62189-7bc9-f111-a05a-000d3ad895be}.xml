@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{7cb62189-7bc9-f111-a05a-000d3ad895be}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ait_title" select="1" icon="1" preview="1">
+        <row name="result" id="ait_roadmapitemid">
+          <cell name="ait_roadmapid" width="90" />
+          <cell name="ait_title" width="360" />
+          <cell name="ait_issecurity" width="80" />
+          <cell name="ait_isactionrequired" width="80" />
+          <cell name="ait_isretirement" width="80" />
+          <cell name="ait_retirementmonth" width="100" />
+          <cell name="ait_flagreason" width="300" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ait_roadmapitem">
+          <attribute name="ait_roadmapitemid" />
+          <attribute name="ait_roadmapid" />
+          <attribute name="ait_title" />
+          <attribute name="ait_issecurity" />
+          <attribute name="ait_isactionrequired" />
+          <attribute name="ait_isretirement" />
+          <attribute name="ait_retirementmonth" />
+          <attribute name="ait_flagreason" />
+          <order attribute="ait_modifiedon_src" descending="true" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+            <filter type="or">
+              <condition attribute="ait_issecurity" operator="eq" value="1" />
+              <condition attribute="ait_isactionrequired" operator="eq" value="1" />
+              <condition attribute="ait_isretirement" operator="eq" value="1" />
+            </filter>
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0.0.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Flagged roadmap items" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

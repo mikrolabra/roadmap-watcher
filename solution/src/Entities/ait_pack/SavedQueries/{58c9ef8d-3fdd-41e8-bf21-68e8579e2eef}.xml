@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>1</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{58c9ef8d-3fdd-41e8-bf21-68e8579e2eef}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ait_name" select="1" icon="1" preview="1">
+        <row name="result" id="ait_packid">
+          <cell name="ait_name" width="220" />
+          <cell name="ait_code" width="120" />
+          <cell name="ait_isactive" width="90" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>4</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ait_pack">
+          <attribute name="ait_packid" />
+          <attribute name="ait_name" />
+          <attribute name="createdon" />
+          <order attribute="ait_name" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <filter type="or" isquickfindfields="1">
+            <condition attribute="ait_name" operator="like" value="{0}" />
+            <condition attribute="ait_code" operator="like" value="{0}" />
+          </filter>
+          <attribute name="ait_code" />
+          <attribute name="ait_isactive" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Quick Find Active Packs" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

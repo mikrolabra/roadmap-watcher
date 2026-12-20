@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{308b54c4-408f-44f1-97ee-4c735e7bda5e}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ait_title" select="1" icon="1" preview="1">
+        <row name="result" id="ait_roadmapitemid">
+          <cell name="ait_title" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ait_roadmapitem">
+          <attribute name="ait_roadmapitemid" />
+          <attribute name="ait_title" />
+          <attribute name="createdon" />
+          <order attribute="ait_title" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="1" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Inactive Roadmap items" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

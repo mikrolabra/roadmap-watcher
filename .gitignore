@@ -1,0 +1,8 @@
+# Build output
+/out/
+*.zip
+
+# Local tooling
+.vscode/
+.env
+__pycache__/

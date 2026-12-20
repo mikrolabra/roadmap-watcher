@@ -1,0 +1,254 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{db85ec97-edcf-444f-8948-ed1e444b363f}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab name="general" id="{AB1C5526-F11C-CDF6-6746-29A2FD9F4D58}" IsUserDefined="1" verticallayout="true" expanded="true" showlabel="true">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="50%">
+              <sections>
+                <section name="item" id="{A2E88E65-3F9F-30ED-6221-D93A2E77220C}" IsUserDefined="1" showlabel="true" showbar="false" columns="1">
+                  <labels>
+                    <label description="Roadmap item (from Microsoft)" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{EC271E9C-4E44-E04F-2325-5F5E587DB7AB}" showlabel="true">
+                        <labels>
+                          <label description="Title" languagecode="1033" />
+                        </labels>
+                        <control id="ait_title" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ait_title" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{1B2ACBC0-347A-D4BA-4C27-9F89B9C11E99}" showlabel="true">
+                        <labels>
+                          <label description="Roadmap ID" languagecode="1033" />
+                        </labels>
+                        <control id="ait_roadmapid" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ait_roadmapid" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{31805CB4-3540-75E5-B6D4-3192B390C96A}" showlabel="true">
+                        <labels>
+                          <label description="Source" languagecode="1033" />
+                        </labels>
+                        <control id="ait_source" classid="{3EF39988-22BB-4f0b-BBBE-64B5A3748AEE}" datafieldname="ait_source" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{4AF69E3F-AE27-B835-1CD6-2F05C8E921DF}" showlabel="true">
+                        <labels>
+                          <label description="Products" languagecode="1033" />
+                        </labels>
+                        <control id="ait_products" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ait_products" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{A5B32E5C-1E0F-7BF6-9DED-FA73A3AFA887}" showlabel="true">
+                        <labels>
+                          <label description="Status" languagecode="1033" />
+                        </labels>
+                        <control id="ait_status" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ait_status" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{7E606A3A-364C-FBFE-1324-F30D26A9DCC8}" showlabel="true">
+                        <labels>
+                          <label description="URL" languagecode="1033" />
+                        </labels>
+                        <control id="ait_url" classid="{71716B6C-711E-476c-8AB8-5D11542BFB47}" datafieldname="ait_url" disabled="true" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="dates" id="{0FF896D5-8743-8A61-E098-75B44C3B1273}" IsUserDefined="1" showlabel="true" showbar="false" columns="1">
+                  <labels>
+                    <label description="Dates" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{9BA812D1-99CB-7848-9210-BCA4E45BF0A6}" showlabel="true">
+                        <labels>
+                          <label description="Preview month" languagecode="1033" />
+                        </labels>
+                        <control id="ait_previewmonth" classid="{5B773807-9FB2-42db-97C3-7A91EFF8ADFF}" datafieldname="ait_previewmonth" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{84310136-DFCA-C0CB-C75B-76B3EF0A89AD}" showlabel="true">
+                        <labels>
+                          <label description="GA month" languagecode="1033" />
+                        </labels>
+                        <control id="ait_gamonth" classid="{5B773807-9FB2-42db-97C3-7A91EFF8ADFF}" datafieldname="ait_gamonth" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{3CEF4513-45DD-4E3A-DAF8-556BFC56DEAA}" showlabel="true">
+                        <labels>
+                          <label description="Created on (source)" languagecode="1033" />
+                        </labels>
+                        <control id="ait_createdon_src" classid="{5B773807-9FB2-42db-97C3-7A91EFF8ADFF}" datafieldname="ait_createdon_src" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{8EF8ADB0-40B3-E5CF-CF2F-62E39678D1C8}" showlabel="true">
+                        <labels>
+                          <label description="Modified on (source)" languagecode="1033" />
+                        </labels>
+                        <control id="ait_modifiedon_src" classid="{5B773807-9FB2-42db-97C3-7A91EFF8ADFF}" datafieldname="ait_modifiedon_src" disabled="true" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+            <column width="50%">
+              <sections>
+                <section name="flags" id="{4F24C898-A318-582C-96E2-AC858903FB8E}" IsUserDefined="1" showlabel="true" showbar="false" columns="1">
+                  <labels>
+                    <label description="Classification (admins may correct)" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{1E9BA88D-22B3-C19D-3170-E84AE062047D}" showlabel="true">
+                        <labels>
+                          <label description="Is security" languagecode="1033" />
+                        </labels>
+                        <control id="ait_issecurity" classid="{67FAC785-CD58-4f9f-ABB3-4B7DDC6ED5ED}" datafieldname="ait_issecurity" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{201971E6-5878-A5AC-C43C-BBC02533DE7C}" showlabel="true">
+                        <labels>
+                          <label description="Is action required" languagecode="1033" />
+                        </labels>
+                        <control id="ait_isactionrequired" classid="{67FAC785-CD58-4f9f-ABB3-4B7DDC6ED5ED}" datafieldname="ait_isactionrequired" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{2733B95D-DA68-AFCC-03F4-DF03F7AD87C7}" showlabel="true">
+                        <labels>
+                          <label description="Is retirement" languagecode="1033" />
+                        </labels>
+                        <control id="ait_isretirement" classid="{67FAC785-CD58-4f9f-ABB3-4B7DDC6ED5ED}" datafieldname="ait_isretirement" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{0C259431-E83C-0C53-0998-41B1A62F15D3}" showlabel="true">
+                        <labels>
+                          <label description="Retirement month" languagecode="1033" />
+                        </labels>
+                        <control id="ait_retirementmonth" classid="{5B773807-9FB2-42db-97C3-7A91EFF8ADFF}" datafieldname="ait_retirementmonth" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{015828F5-579B-2E1F-79FA-084B5BB5EC1E}" showlabel="true">
+                        <labels>
+                          <label description="Flag reason" languagecode="1033" />
+                        </labels>
+                        <control id="ait_flagreason" classid="{E0DECE4B-6FC8-4a8f-A065-082708572369}" datafieldname="ait_flagreason" disabled="true" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab name="description" id="{61758631-46BC-BE42-B75E-1A4F716ED14B}" IsUserDefined="1" verticallayout="true" expanded="true" showlabel="true">
+          <labels>
+            <label description="Description" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section name="description" id="{CAA79DA8-7A09-9275-B91A-7C4E87476265}" IsUserDefined="1" showlabel="true" showbar="false" columns="1">
+                  <labels>
+                    <label description="Description" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{7800126B-8DA0-C01A-B6EB-9E906E731546}" showlabel="true">
+                        <labels>
+                          <label description="Description" languagecode="1033" />
+                        </labels>
+                        <control id="ait_description" classid="{E0DECE4B-6FC8-4a8f-A065-082708572369}" datafieldname="ait_description" disabled="true" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab name="sent" id="{AB972059-0314-DEA7-2E14-4521ED39FD54}" IsUserDefined="1" verticallayout="true" expanded="true" showlabel="true">
+          <labels>
+            <label description="Sent to" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section name="notifications" id="{8ABCF785-85D0-5236-E3E7-24D11E550292}" IsUserDefined="1" showlabel="true" showbar="false" columns="1">
+                  <labels>
+                    <label description="Users this item was sent to" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{A309C8AC-7F9C-71D4-DE2B-70CBA20BCD69}" showlabel="false" rowspan="10">
+                        <labels>
+                          <label description="Notifications" languagecode="1033" />
+                        </labels>
+                        <control id="item_notifications" classid="{E7A81278-8635-4d9e-8D4D-59480B391C5B}" indicationOfSubgrid="true">
+                          <parameters>
+                            <RecordsPerPage>25</RecordsPerPage>
+                            <AutoExpand>Fixed</AutoExpand>
+                            <EnableQuickFind>false</EnableQuickFind>
+                            <EnableViewPicker>false</EnableViewPicker>
+                            <ViewIds>{F2D3DC81-DC03-43A4-B421-E3B1D366A30E}</ViewIds>
+                            <EnableJumpBar>false</EnableJumpBar>
+                            <ChartGridMode>Grid</ChartGridMode>
+                            <VisualizationId />
+                            <IsUserView>false</IsUserView>
+                            <IsUserChart>false</IsUserChart>
+                            <TargetEntityType>ait_notification</TargetEntityType>
+                            <RelationshipName>ait_roadmapitem_notification</RelationshipName>
+                            <ViewId>{F2D3DC81-DC03-43A4-B421-E3B1D366A30E}</ViewId>
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

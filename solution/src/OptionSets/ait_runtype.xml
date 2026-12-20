@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<optionset Name="ait_runtype" localizedName="Run type" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <OptionSetType>picklist</OptionSetType>
+  <IsGlobal>1</IsGlobal>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <displaynames>
+    <displayname description="Run type" languagecode="1033" />
+  </displaynames>
+  <options>
+    <option value="748120000" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Harvest" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="748120001" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Catalog Refresh" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="748120002" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Digest" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="748120003" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Setup" languagecode="1033" />
+      </labels>
+    </option>
+  </options>
+</optionset>

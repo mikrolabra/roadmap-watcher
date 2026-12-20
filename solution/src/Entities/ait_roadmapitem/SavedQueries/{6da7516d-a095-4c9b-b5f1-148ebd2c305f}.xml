@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{6da7516d-a095-4c9b-b5f1-148ebd2c305f}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ait_title" select="1" icon="1" preview="1">
+        <row name="result" id="ait_roadmapitemid">
+          <cell name="ait_roadmapid" width="120" />
+          <cell name="ait_source" width="110" />
+          <cell name="ait_title" width="360" />
+          <cell name="ait_products" width="220" />
+          <cell name="ait_status" width="110" />
+          <cell name="ait_gamonth" width="100" />
+          <cell name="ait_modifiedon_src" width="140" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ait_roadmapitem">
+          <attribute name="ait_roadmapitemid" />
+          <attribute name="ait_roadmapid" />
+          <attribute name="ait_source" />
+          <attribute name="ait_title" />
+          <attribute name="ait_products" />
+          <attribute name="ait_status" />
+          <attribute name="ait_gamonth" />
+          <attribute name="ait_modifiedon_src" />
+          <order attribute="ait_modifiedon_src" descending="true" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Active Roadmap items" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

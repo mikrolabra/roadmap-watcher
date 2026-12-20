@@ -1,0 +1,245 @@
+{
+  "solution": {
+    "uniqueName": "AITRoadmapWatch",
+    "displayName": "AIT Roadmap Watch",
+    "publisherUniqueName": "AdvancedAITools",
+    "version": "1.0.0.0",
+    "description": "Copilot Studio agent that sends Microsoft 365 roadmap and Azure update digests in Teams."
+  },
+  "globalChoices": [
+    {
+      "name": "ait_frequency",
+      "displayName": "Digest frequency",
+      "options": [ "Daily", "Weekly", "Monthly" ]
+    },
+    {
+      "name": "ait_weekday",
+      "displayName": "Weekday",
+      "options": [ "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday" ]
+    },
+    {
+      "name": "ait_flag",
+      "displayName": "Classification flag",
+      "options": [ "Security", "Action required", "Retirement" ]
+    },
+    {
+      "name": "ait_field",
+      "displayName": "Match field",
+      "options": [ "Title", "Description", "Both" ]
+    },
+    {
+      "name": "ait_category",
+      "displayName": "Digest category",
+      "options": [ "Critical", "Deprecation", "New feature" ]
+    },
+    {
+      "name": "ait_runtype",
+      "displayName": "Run type",
+      "options": [ "Harvest", "Catalog Refresh", "Digest", "Setup" ]
+    },
+    {
+      "name": "ait_source",
+      "displayName": "Source",
+      "options": [ "Microsoft 365", "Azure" ]
+    },
+    {
+      "name": "ait_runstatus",
+      "displayName": "Run status",
+      "options": [ "Running", "Succeeded", "Failed" ]
+    }
+  ],
+  "tables": [
+    {
+      "schemaName": "ait_product",
+      "displayName": "Product",
+      "pluralName": "Products",
+      "description": "Catalog of exact product names from the Microsoft 365 roadmap and Azure Updates.",
+      "primaryName": { "schemaName": "ait_name", "displayName": "Name", "maxLength": 200, "description": "Exact product facet value from the roadmap." },
+      "columns": [
+        { "schemaName": "ait_displayname", "type": "string", "displayName": "Display name", "maxLength": 200 },
+        { "schemaName": "ait_aliases", "type": "string", "displayName": "Aliases", "maxLength": 500, "description": "Comma-separated short names, e.g. \"teams, msteams\"." },
+        { "schemaName": "ait_isactive", "type": "boolean", "displayName": "Is active", "default": true },
+        { "schemaName": "ait_lastseenon", "type": "datetime", "displayName": "Last seen on" },
+        { "schemaName": "ait_itemcount", "type": "integer", "displayName": "Item count", "min": 0, "max": 2147483647 },
+        { "schemaName": "ait_source", "type": "choice", "displayName": "Source", "choice": "ait_source", "description": "Where the product name comes from. Empty means Microsoft 365." }
+      ],
+      "keys": [
+        { "schemaName": "ait_key_product_name", "displayName": "Product name", "columns": [ "ait_name" ] }
+      ]
+    },
+    {
+      "schemaName": "ait_pack",
+      "displayName": "Pack",
+      "pluralName": "Packs",
+      "description": "Admin-defined bundle of products.",
+      "primaryName": { "schemaName": "ait_name", "displayName": "Name", "maxLength": 100 },
+      "columns": [
+        { "schemaName": "ait_code", "type": "string", "displayName": "Code", "maxLength": 50, "description": "One word used in commands, e.g. security." },
+        { "schemaName": "ait_description", "type": "memo", "displayName": "Description", "maxLength": 2000 },
+        { "schemaName": "ait_isactive", "type": "boolean", "displayName": "Is active", "default": true },
+        { "schemaName": "ait_source", "type": "choice", "displayName": "Source", "choice": "ait_source", "description": "Which product list the pack belongs to. Empty means Microsoft 365." },
+        { "schemaName": "ait_azurecategory", "type": "string", "displayName": "Azure category", "maxLength": 100, "description": "Azure product category whose new products Catalog Refresh adds to this pack." }
+      ],
+      "keys": [
+        { "schemaName": "ait_key_pack_code", "displayName": "Pack code", "columns": [ "ait_code" ] }
+      ]
+    },
+    {
+      "schemaName": "ait_subscriber",
+      "displayName": "Subscriber",
+      "pluralName": "Subscribers",
+      "description": "One row per agent user.",
+      "primaryName": { "schemaName": "ait_displayname", "displayName": "Display name", "maxLength": 200 },
+      "columns": [
+        { "schemaName": "ait_aadobjectid", "type": "string", "displayName": "Entra object ID", "maxLength": 36 },
+        { "schemaName": "ait_upn", "type": "string", "displayName": "UPN", "maxLength": 320 },
+        { "schemaName": "ait_lookaheadmonths", "type": "integer", "displayName": "Look-ahead months", "min": 1, "max": 24 },
+        { "schemaName": "ait_criticalwindowmonths", "type": "integer", "displayName": "Critical window months", "min": 1, "max": 24 },
+        { "schemaName": "ait_frequency", "type": "choice", "displayName": "Frequency", "choice": "ait_frequency" },
+        { "schemaName": "ait_weekday", "type": "choice", "displayName": "Weekday", "choice": "ait_weekday" },
+        { "schemaName": "ait_ispaused", "type": "boolean", "displayName": "Is paused", "default": false },
+        { "schemaName": "ait_sendemptydigest", "type": "boolean", "displayName": "Send empty digest", "default": false, "description": "Send a short card when a scheduled digest has no new items." },
+        { "schemaName": "ait_lastdigeston", "type": "datetime", "displayName": "Last digest on" },
+        { "schemaName": "ait_nextdueon", "type": "datetime", "displayName": "Next due on" }
+      ],
+      "keys": [
+        { "schemaName": "ait_key_subscriber_aadobjectid", "displayName": "Entra object ID", "columns": [ "ait_aadobjectid" ] }
+      ]
+    },
+    {
+      "schemaName": "ait_subscription",
+      "displayName": "Subscription",
+      "pluralName": "Subscriptions",
+      "description": "A product or pack that a subscriber follows.",
+      "primaryName": { "schemaName": "ait_name", "displayName": "Name", "maxLength": 400 },
+      "columns": [
+        { "schemaName": "ait_subscriberid", "type": "lookup", "displayName": "Subscriber", "target": "ait_subscriber", "relationship": "ait_subscriber_subscription", "onDelete": "Cascade" },
+        { "schemaName": "ait_productid", "type": "lookup", "displayName": "Product", "target": "ait_product", "relationship": "ait_product_subscription", "onDelete": "Restrict" },
+        { "schemaName": "ait_packid", "type": "lookup", "displayName": "Pack", "target": "ait_pack", "relationship": "ait_pack_subscription", "onDelete": "Restrict" },
+        { "schemaName": "ait_targetkey", "type": "string", "displayName": "Target key", "maxLength": 300, "description": "product:<exact product name> or pack:<code>." }
+      ],
+      "keys": [
+        { "schemaName": "ait_key_subscription_target", "displayName": "Subscriber and target", "columns": [ "ait_subscriberid", "ait_targetkey" ] }
+      ]
+    },
+    {
+      "schemaName": "ait_roadmapitem",
+      "displayName": "Roadmap item",
+      "pluralName": "Roadmap items",
+      "description": "Harvested Microsoft 365 roadmap item or Azure update.",
+      "primaryName": { "schemaName": "ait_title", "displayName": "Title", "maxLength": 500 },
+      "columns": [
+        { "schemaName": "ait_roadmapid", "type": "string", "displayName": "Roadmap ID", "maxLength": 200, "description": "Source id; Azure updates are stored as azure-<id>." },
+        { "schemaName": "ait_description", "type": "memo", "displayName": "Description", "maxLength": 100000 },
+        { "schemaName": "ait_products", "type": "string", "displayName": "Products", "maxLength": 2000, "description": "Pipe-joined exact product names." },
+        { "schemaName": "ait_status", "type": "string", "displayName": "Status", "maxLength": 100 },
+        { "schemaName": "ait_gamonth", "type": "dateonly", "displayName": "GA month" },
+        { "schemaName": "ait_previewmonth", "type": "dateonly", "displayName": "Preview month" },
+        { "schemaName": "ait_createdon_src", "type": "datetime", "displayName": "Created on (source)" },
+        { "schemaName": "ait_modifiedon_src", "type": "datetime", "displayName": "Modified on (source)" },
+        { "schemaName": "ait_url", "type": "url", "displayName": "URL", "maxLength": 300 },
+        { "schemaName": "ait_issecurity", "type": "boolean", "displayName": "Is security", "default": false },
+        { "schemaName": "ait_isactionrequired", "type": "boolean", "displayName": "Is action required", "default": false },
+        { "schemaName": "ait_isretirement", "type": "boolean", "displayName": "Is retirement", "default": false },
+        { "schemaName": "ait_retirementmonth", "type": "dateonly", "displayName": "Retirement month" },
+        { "schemaName": "ait_flagreason", "type": "memo", "displayName": "Flag reason", "maxLength": 2000 },
+        { "schemaName": "ait_source", "type": "choice", "displayName": "Source", "choice": "ait_source", "description": "Empty means Microsoft 365." }
+      ],
+      "keys": [
+        { "schemaName": "ait_key_roadmapitem_roadmapid", "displayName": "Roadmap ID", "columns": [ "ait_roadmapid" ] }
+      ]
+    },
+    {
+      "schemaName": "ait_notification",
+      "displayName": "Notification",
+      "pluralName": "Notifications",
+      "description": "Sent log. One row per roadmap item sent to a subscriber.",
+      "primaryName": { "schemaName": "ait_name", "displayName": "Name", "maxLength": 400 },
+      "columns": [
+        { "schemaName": "ait_subscriberid", "type": "lookup", "displayName": "Subscriber", "target": "ait_subscriber", "relationship": "ait_subscriber_notification", "onDelete": "Cascade" },
+        { "schemaName": "ait_roadmapitemid", "type": "lookup", "displayName": "Roadmap item", "target": "ait_roadmapitem", "relationship": "ait_roadmapitem_notification", "onDelete": "Restrict" },
+        { "schemaName": "ait_category", "type": "choice", "displayName": "Category", "choice": "ait_category" },
+        { "schemaName": "ait_senton", "type": "datetime", "displayName": "Sent on" }
+      ],
+      "keys": [
+        { "schemaName": "ait_key_notification_item", "displayName": "Subscriber and item", "columns": [ "ait_subscriberid", "ait_roadmapitemid" ] }
+      ]
+    },
+    {
+      "schemaName": "ait_classificationrule",
+      "displayName": "Classification rule",
+      "pluralName": "Classification rules",
+      "description": "Keyword phrase that sets a classification flag.",
+      "primaryName": { "schemaName": "ait_phrase", "displayName": "Phrase", "maxLength": 200 },
+      "columns": [
+        { "schemaName": "ait_flag", "type": "choice", "displayName": "Flag", "choice": "ait_flag" },
+        { "schemaName": "ait_field", "type": "choice", "displayName": "Field", "choice": "ait_field", "default": "Both" },
+        { "schemaName": "ait_isactive", "type": "boolean", "displayName": "Is active", "default": true }
+      ],
+      "keys": [
+        { "schemaName": "ait_key_rule_flag_phrase", "displayName": "Flag and phrase", "columns": [ "ait_flag", "ait_phrase" ] }
+      ]
+    },
+    {
+      "schemaName": "ait_runlog",
+      "displayName": "Run log",
+      "pluralName": "Run logs",
+      "description": "One row per harvest, catalog, digest or setup run.",
+      "primaryName": { "schemaName": "ait_name", "displayName": "Name", "maxLength": 200 },
+      "columns": [
+        { "schemaName": "ait_runtype", "type": "choice", "displayName": "Run type", "choice": "ait_runtype" },
+        { "schemaName": "ait_runstatus", "type": "choice", "displayName": "Run status", "choice": "ait_runstatus" },
+        { "schemaName": "ait_startedon", "type": "datetime", "displayName": "Started on" },
+        { "schemaName": "ait_endedon", "type": "datetime", "displayName": "Ended on" },
+        { "schemaName": "ait_itemcount", "type": "integer", "displayName": "Item count", "min": 0, "max": 2147483647 },
+        { "schemaName": "ait_watermark", "type": "datetime", "displayName": "Watermark" },
+        { "schemaName": "ait_error", "type": "memo", "displayName": "Error", "maxLength": 100000 },
+        { "schemaName": "ait_source", "type": "choice", "displayName": "Source", "choice": "ait_source", "description": "Harvest runs only: which source the watermark belongs to. Empty means Microsoft 365." }
+      ],
+      "keys": []
+    }
+  ],
+  "manyToMany": [
+    {
+      "schemaName": "ait_pack_product",
+      "entity1": "ait_pack",
+      "entity2": "ait_product",
+      "intersectEntity": "ait_pack_product"
+    }
+  ],
+  "roles": [
+    {
+      "name": "AIT Roadmap Watch Service",
+      "description": "Service account or application user that owns the flow connections.",
+      "privileges": [
+        { "tables": [ "ait_product", "ait_pack", "ait_subscriber", "ait_subscription", "ait_roadmapitem", "ait_notification", "ait_classificationrule", "ait_runlog" ], "access": [ "Create", "Read", "Write", "Delete", "Append", "AppendTo" ] }
+      ]
+    },
+    {
+      "name": "AIT Roadmap Watch Admin",
+      "description": "Tenant admins using the admin app.",
+      "privileges": [
+        { "tables": [ "ait_product", "ait_pack", "ait_classificationrule", "ait_runlog" ], "access": [ "Create", "Read", "Write", "Delete", "Append", "AppendTo" ] },
+        { "tables": [ "ait_subscriber", "ait_subscription", "ait_roadmapitem", "ait_notification" ], "access": [ "Read" ] }
+      ]
+    }
+  ],
+  "connectionReferences": [
+    { "logicalName": "ait_Dataverse", "displayName": "AIT Roadmap Watch Dataverse", "connectorId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps" },
+    { "logicalName": "ait_Teams", "displayName": "AIT Roadmap Watch Teams", "connectorId": "/providers/Microsoft.PowerApps/apis/shared_teams" }
+  ],
+  "environmentVariables": [
+    { "schemaName": "ait_McpServerUrl", "displayName": "MCP server URL", "type": "String", "default": "https://www.microsoft.com/releasecommunications/mcp", "description": "Release Communications MCP endpoint." },
+    { "schemaName": "ait_CloudInstance", "displayName": "Cloud instance", "type": "String", "default": "Worldwide (Standard Multi-Tenant)", "description": "Roadmap cloud filter." },
+    { "schemaName": "ait_MaxProductsPerUser", "displayName": "Max products per user", "type": "Number", "default": "0", "description": "Per-user product cap after pack expansion. 0 = no limit." },
+    { "schemaName": "ait_DefaultLookaheadMonths", "displayName": "Default look-ahead months", "type": "Number", "default": "3", "description": "Look-ahead for new subscribers." },
+    { "schemaName": "ait_DefaultCriticalWindowMonths", "displayName": "Default critical window months", "type": "Number", "default": "6", "description": "Critical retirement window for new subscribers." },
+    { "schemaName": "ait_DeliveryHourUtc", "displayName": "Delivery hour (UTC)", "type": "Number", "default": "7", "description": "Hour of the daily digest run." },
+    { "schemaName": "ait_MaxItemsPerDigest", "displayName": "Max items per digest", "type": "Number", "default": "25", "description": "Items per digest card." },
+    { "schemaName": "ait_BackfillDays", "displayName": "Backfill days", "type": "Number", "default": "30", "description": "History a new subscription receives." },
+    { "schemaName": "ait_AiVerification", "displayName": "AI verification", "type": "Boolean", "default": "yes", "description": "AI check on keyword hits." },
+    { "schemaName": "ait_MaxAiChecksPerRun", "displayName": "Max AI checks per run", "type": "Number", "default": "50", "description": "Most AI checks per harvest run; a cost guard." },
+    { "schemaName": "ait_HarvestAzure", "displayName": "Harvest Azure updates", "type": "Boolean", "default": "yes", "description": "Harvest Azure Updates and refresh the Azure product catalog." },
+    { "schemaName": "ait_SendEmptyDigest", "displayName": "Send empty digest", "type": "Boolean", "default": "no", "description": "Default for new subscribers: send a short card when a scheduled digest has no new items." }
+  ]
+}

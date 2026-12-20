@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>1</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{b1764e77-67a1-4f92-9134-fef2b8c8a26a}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ait_name" select="1" icon="1" preview="1">
+        <row name="result" id="ait_productid">
+          <cell name="ait_name" width="260" />
+          <cell name="ait_displayname" width="200" />
+          <cell name="ait_aliases" width="200" />
+          <cell name="ait_isactive" width="90" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>4</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ait_product">
+          <attribute name="ait_productid" />
+          <attribute name="ait_name" />
+          <attribute name="createdon" />
+          <order attribute="ait_name" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <filter type="or" isquickfindfields="1">
+            <condition attribute="ait_name" operator="like" value="{0}" />
+            <condition attribute="ait_aliases" operator="like" value="{0}" />
+            <condition attribute="ait_displayname" operator="like" value="{0}" />
+          </filter>
+          <attribute name="ait_displayname" />
+          <attribute name="ait_aliases" />
+          <attribute name="ait_isactive" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Quick Find Active Products" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

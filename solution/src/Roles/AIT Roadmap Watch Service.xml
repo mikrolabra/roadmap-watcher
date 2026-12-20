@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Role id="{e087aef9-46c6-f111-a05a-000d3ad895be}" name="AIT Roadmap Watch Service" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <IsCustomizable>1</IsCustomizable>
+  <IsAutoAssigned>0</IsAutoAssigned>
+  <RolePrivileges>
+    <RolePrivilege name="prvAppendait_classificationrule" level="Global" />
+    <RolePrivilege name="prvAppendait_notification" level="Global" />
+    <RolePrivilege name="prvAppendait_pack" level="Global" />
+    <RolePrivilege name="prvAppendait_product" level="Global" />
+    <RolePrivilege name="prvAppendait_roadmapitem" level="Global" />
+    <RolePrivilege name="prvAppendait_runlog" level="Global" />
+    <RolePrivilege name="prvAppendait_subscriber" level="Global" />
+    <RolePrivilege name="prvAppendait_subscription" level="Global" />
+    <RolePrivilege name="prvAppendToait_classificationrule" level="Global" />
+    <RolePrivilege name="prvAppendToait_notification" level="Global" />
+    <RolePrivilege name="prvAppendToait_pack" level="Global" />
+    <RolePrivilege name="prvAppendToait_product" level="Global" />
+    <RolePrivilege name="prvAppendToait_roadmapitem" level="Global" />
+    <RolePrivilege name="prvAppendToait_runlog" level="Global" />
+    <RolePrivilege name="prvAppendToait_subscriber" level="Global" />
+    <RolePrivilege name="prvAppendToait_subscription" level="Global" />
+    <RolePrivilege name="prvCreateait_classificationrule" level="Global" />
+    <RolePrivilege name="prvCreateait_notification" level="Global" />
+    <RolePrivilege name="prvCreateait_pack" level="Global" />
+    <RolePrivilege name="prvCreateait_product" level="Global" />
+    <RolePrivilege name="prvCreateait_roadmapitem" level="Global" />
+    <RolePrivilege name="prvCreateait_runlog" level="Global" />
+    <RolePrivilege name="prvCreateait_subscriber" level="Global" />
+    <RolePrivilege name="prvCreateait_subscription" level="Global" />
+    <RolePrivilege name="prvCreateSharePointData" level="Global" />
+    <RolePrivilege name="prvDeleteait_classificationrule" level="Global" />
+    <RolePrivilege name="prvDeleteait_notification" level="Global" />
+    <RolePrivilege name="prvDeleteait_pack" level="Global" />
+    <RolePrivilege name="prvDeleteait_product" level="Global" />
+    <RolePrivilege name="prvDeleteait_roadmapitem" level="Global" />
+    <RolePrivilege name="prvDeleteait_runlog" level="Global" />
+    <RolePrivilege name="prvDeleteait_subscriber" level="Global" />
+    <RolePrivilege name="prvDeleteait_subscription" level="Global" />
+    <RolePrivilege name="prvReadait_classificationrule" level="Global" />
+    <RolePrivilege name="prvReadait_notification" level="Global" />
+    <RolePrivilege name="prvReadait_pack" level="Global" />
+    <RolePrivilege name="prvReadait_product" level="Global" />
+    <RolePrivilege name="prvReadait_roadmapitem" level="Global" />
+    <RolePrivilege name="prvReadait_runlog" level="Global" />
+    <RolePrivilege name="prvReadait_subscriber" level="Global" />
+    <RolePrivilege name="prvReadait_subscription" level="Global" />
+    <RolePrivilege name="prvReadPluginAssembly" level="Global" />
+    <RolePrivilege name="prvReadPluginType" level="Global" />
+    <RolePrivilege name="prvReadSdkMessage" level="Global" />
+    <RolePrivilege name="prvReadSdkMessageProcessingStep" level="Global" />
+    <RolePrivilege name="prvReadSdkMessageProcessingStepImage" level="Global" />
+    <RolePrivilege name="prvReadSharePointData" level="Global" />
+    <RolePrivilege name="prvReadSharePointDocument" level="Global" />
+    <RolePrivilege name="prvWriteait_classificationrule" level="Global" />
+    <RolePrivilege name="prvWriteait_notification" level="Global" />
+    <RolePrivilege name="prvWriteait_pack" level="Global" />
+    <RolePrivilege name="prvWriteait_product" level="Global" />
+    <RolePrivilege name="prvWriteait_roadmapitem" level="Global" />
+    <RolePrivilege name="prvWriteait_runlog" level="Global" />
+    <RolePrivilege name="prvWriteait_subscriber" level="Global" />
+    <RolePrivilege name="prvWriteait_subscription" level="Global" />
+    <RolePrivilege name="prvWriteSharePointData" level="Global" />
+  </RolePrivileges>
+</Role>

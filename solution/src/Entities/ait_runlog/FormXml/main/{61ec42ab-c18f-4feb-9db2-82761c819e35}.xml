@@ -1,0 +1,140 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{61ec42ab-c18f-4feb-9db2-82761c819e35}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab name="general" id="{661F885A-68F5-DB29-89B8-7EB3D95F2D8D}" IsUserDefined="1" verticallayout="true" expanded="true" showlabel="true">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="50%">
+              <sections>
+                <section name="run" id="{78EC09D8-CE9E-B4DF-ACDB-F7ECB9CB1B05}" IsUserDefined="1" showlabel="true" showbar="false" columns="1">
+                  <labels>
+                    <label description="Run (written by the flows)" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{FC68819A-688A-3590-BC1A-79198785AFD2}" showlabel="true">
+                        <labels>
+                          <label description="Name" languagecode="1033" />
+                        </labels>
+                        <control id="ait_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ait_name" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{CB1A6E4D-DB07-4709-E70E-CBC08BA856FD}" showlabel="true">
+                        <labels>
+                          <label description="Run type" languagecode="1033" />
+                        </labels>
+                        <control id="ait_runtype" classid="{3EF39988-22BB-4f0b-BBBE-64B5A3748AEE}" datafieldname="ait_runtype" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{71812642-6360-6100-5DD3-8D7ABA323848}" showlabel="true">
+                        <labels>
+                          <label description="Source" languagecode="1033" />
+                        </labels>
+                        <control id="ait_source" classid="{3EF39988-22BB-4f0b-BBBE-64B5A3748AEE}" datafieldname="ait_source" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{F1DE49D6-BF13-F233-74BB-AF2578AEB6F2}" showlabel="true">
+                        <labels>
+                          <label description="Run status" languagecode="1033" />
+                        </labels>
+                        <control id="ait_runstatus" classid="{3EF39988-22BB-4f0b-BBBE-64B5A3748AEE}" datafieldname="ait_runstatus" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{09663B7F-CDC4-B26E-2E5B-AB8E080846E5}" showlabel="true">
+                        <labels>
+                          <label description="Item count" languagecode="1033" />
+                        </labels>
+                        <control id="ait_itemcount" classid="{C6D124CA-7EDA-4a60-AEA9-7FB8D318B68F}" datafieldname="ait_itemcount" disabled="true" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+            <column width="50%">
+              <sections>
+                <section name="times" id="{A7DBDC68-3BC5-7628-36B2-2703B5322D2C}" IsUserDefined="1" showlabel="true" showbar="false" columns="1">
+                  <labels>
+                    <label description="Times (UTC)" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{DD86C716-A35E-A85F-FD1F-60A6CBE2FF93}" showlabel="true">
+                        <labels>
+                          <label description="Started on" languagecode="1033" />
+                        </labels>
+                        <control id="ait_startedon" classid="{5B773807-9FB2-42db-97C3-7A91EFF8ADFF}" datafieldname="ait_startedon" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{E594E9B6-6478-5E1F-7CC8-AC61EE739078}" showlabel="true">
+                        <labels>
+                          <label description="Ended on" languagecode="1033" />
+                        </labels>
+                        <control id="ait_endedon" classid="{5B773807-9FB2-42db-97C3-7A91EFF8ADFF}" datafieldname="ait_endedon" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{B858EDFF-64AA-9EDB-92C4-327A6C334E17}" showlabel="true">
+                        <labels>
+                          <label description="Watermark" languagecode="1033" />
+                        </labels>
+                        <control id="ait_watermark" classid="{5B773807-9FB2-42db-97C3-7A91EFF8ADFF}" datafieldname="ait_watermark" disabled="true" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab name="error" id="{BC78C2D3-886A-6A57-7E27-B83BE844A23F}" IsUserDefined="1" verticallayout="true" expanded="true" showlabel="true">
+          <labels>
+            <label description="Error" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section name="error" id="{5B0496C5-801A-CC01-1B74-B947DA01FDAC}" IsUserDefined="1" showlabel="true" showbar="false" columns="1">
+                  <labels>
+                    <label description="Error" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{1350428C-C0B4-2B72-EBC5-3F27B4CD2C3D}" showlabel="true">
+                        <labels>
+                          <label description="Error" languagecode="1033" />
+                        </labels>
+                        <control id="ait_error" classid="{E0DECE4B-6FC8-4a8f-A065-082708572369}" datafieldname="ait_error" disabled="true" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

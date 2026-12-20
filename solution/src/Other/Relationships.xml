@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="ait_pack_product" />
+  <EntityRelationship Name="ait_pack_subscription" />
+  <EntityRelationship Name="ait_product_subscription" />
+  <EntityRelationship Name="ait_roadmapitem_notification" />
+  <EntityRelationship Name="ait_subscriber_notification" />
+  <EntityRelationship Name="ait_subscriber_subscription" />
+  <EntityRelationship Name="lk_ait_classificationrule_createdby" />
+  <EntityRelationship Name="lk_ait_classificationrule_modifiedby" />
+  <EntityRelationship Name="lk_ait_notification_createdby" />
+  <EntityRelationship Name="lk_ait_notification_modifiedby" />
+  <EntityRelationship Name="lk_ait_pack_createdby" />
+  <EntityRelationship Name="lk_ait_pack_modifiedby" />
+  <EntityRelationship Name="lk_ait_product_createdby" />
+  <EntityRelationship Name="lk_ait_product_modifiedby" />
+  <EntityRelationship Name="lk_ait_roadmapitem_createdby" />
+  <EntityRelationship Name="lk_ait_roadmapitem_modifiedby" />
+  <EntityRelationship Name="lk_ait_runlog_createdby" />
+  <EntityRelationship Name="lk_ait_runlog_modifiedby" />
+  <EntityRelationship Name="lk_ait_subscriber_createdby" />
+  <EntityRelationship Name="lk_ait_subscriber_modifiedby" />
+  <EntityRelationship Name="lk_ait_subscription_createdby" />
+  <EntityRelationship Name="lk_ait_subscription_modifiedby" />
+  <EntityRelationship Name="organization_ait_classificationrule" />
+  <EntityRelationship Name="organization_ait_notification" />
+  <EntityRelationship Name="organization_ait_pack" />
+  <EntityRelationship Name="organization_ait_product" />
+  <EntityRelationship Name="organization_ait_roadmapitem" />
+  <EntityRelationship Name="organization_ait_runlog" />
+  <EntityRelationship Name="organization_ait_subscriber" />
+  <EntityRelationship Name="organization_ait_subscription" />
+</EntityRelationships>
