@@ -14,6 +14,18 @@ Roadmap data comes from Microsoft's public Release Communications endpoint (`htt
 
 > This is a sample, not a supported product. The classification is keyword- and AI-based and can be wrong. Always check the linked roadmap item before acting on it.
 
+## Screenshots
+
+| Digest card in Teams | Settings card (`/mysettings`) |
+| --- | --- |
+| <img src="docs/images/digest-card.png" alt="Roadmap digest card in Teams listing six new features, each with its products, status and GA date" width="400"> | <img src="docs/images/settings-card.png" alt="My digest settings card with pack checkboxes, product pickers, frequency, look-ahead and critical window" width="400"> |
+
+The **Roadmap Watcher Admin** app manages the catalog: packs, products and their aliases, and classification rules.
+
+![Active Packs view in the Roadmap Watcher Admin app](docs/images/admin-packs.png)
+
+![Active Products view with display names, aliases, source and item count](docs/images/admin-products.png)
+
 ## Commands
 
 Generative orchestration is off. A Command Router topic catches every message, parses the slash command with Power Fx and redirects to the matching topic, so commands behave the same way every time. Each command topic calls one workflow.
